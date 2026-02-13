@@ -1,2 +1,2 @@
-# JavaScript Review Project by Al_Jay_Cris_Antona
+# JavaScript Review Project by Al Jay Cris Antona
 This project is a review of JavaScripts concepts, from beginner to advanced.
